@@ -1,6 +1,5 @@
 # Sistema de Cotação de moedas
 
-Uma coleção de utilitários e componentes React/Next.js criada para consumo em projetos internos. Este README explica a estrutura do projeto, como rodar localmente, tecnologias usadas e como estender/usar os componentes.
 
 ---
 
